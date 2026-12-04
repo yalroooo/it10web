@@ -60,12 +60,7 @@ body {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
 }
 
-.border-teal   { border-color: #38bdf8; }
-.border-green  { border-color: #22c55e; }
-.border-purple { border-color: #9333ea; }
-.border-amber  { border-color: #f59e0b; }
-.border-rose   { border-color: #f43f5e; }
-.border-black  { border-color: #18181b; }
+
 
 .card-image {
   height: 190px;
